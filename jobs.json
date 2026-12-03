@@ -1,8 +1,24 @@
 {
   "organization": "Emmaus Homes",
-  "updated": "2026-12-02T08:28:28.429Z",
+  "updated": "2026-12-03T13:05:39.036Z",
   "source": "github-actions-scraper",
   "jobs": [
+    {
+      "id": "EH-366589",
+      "paycomId": "366589",
+      "reqId": "42440",
+      "title": "RN Case Manager",
+      "department": "Clinical & Nursing",
+      "location": "St. Charles, MO",
+      "type": "Full-Time",
+      "schedule": "",
+      "posted": "2026-12-03",
+      "featured": false,
+      "summary": "The RN Case Manager will monitor and guide the health and safety of clients served by Emmaus and will provide direct services, as determined by each client’s Person-Centered Support Plan and Support Team, to ensure their health and safety. The RN Cas",
+      "description": "",
+      "salary": "$78,000.00 - $85,000.00",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/94B3CAF17B7DBAF1453DBE44CECB7C13/jobs/366589"
+    },
     {
       "id": "EH-359652",
       "paycomId": "359652",
