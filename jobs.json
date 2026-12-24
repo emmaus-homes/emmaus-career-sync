@@ -1,8 +1,40 @@
 {
   "organization": "Emmaus Homes",
-  "updated": "2026-12-23T17:44:00.227Z",
+  "updated": "2026-12-24T17:32:19.233Z",
   "source": "github-actions-scraper",
   "jobs": [
+    {
+      "id": "EH-370382",
+      "paycomId": "370382",
+      "reqId": "42898",
+      "title": "Talent Services Coordinator",
+      "department": "Administration",
+      "location": "St. Charles, MO",
+      "type": "Full-Time",
+      "schedule": "",
+      "posted": "2026-12-24",
+      "featured": false,
+      "summary": "The Talent Services Coordinator supports the full new hire lifecycle by assisting with recruitment, onboarding, and training coordination. This role ensures that candidates and new employees receive timely communication, a smooth onboarding process, ",
+      "description": "",
+      "salary": "$23.50 - $23.50",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/94B3CAF17B7DBAF1453DBE44CECB7C13/jobs/370382"
+    },
+    {
+      "id": "EH-370366",
+      "paycomId": "370366",
+      "reqId": "42895",
+      "title": "Talent Development Specialist",
+      "department": "General",
+      "location": "St. Charles, MO",
+      "type": "Full-Time",
+      "schedule": "",
+      "posted": "2026-12-24",
+      "featured": false,
+      "summary": "The Talent Development Specialist is responsible for preparing new hires for success by delivering high-quality onboarding, training, and early development experiences. This role ensures employees are confident, capable, and supported as they transit",
+      "description": "",
+      "salary": "$24.00 - $26.00",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/94B3CAF17B7DBAF1453DBE44CECB7C13/jobs/370366"
+    },
     {
       "id": "EH-366589",
       "paycomId": "366589",
