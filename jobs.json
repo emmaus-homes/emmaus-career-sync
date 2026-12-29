@@ -1,6 +1,6 @@
 {
   "organization": "Emmaus Homes",
-  "updated": "2026-12-28T21:21:26.337Z",
+  "updated": "2026-12-29T18:30:45.272Z",
   "source": "github-actions-scraper",
   "jobs": [
     {
@@ -50,22 +50,6 @@
       "description": "",
       "salary": "$78,000.00 - $85,000.00",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/94B3CAF17B7DBAF1453DBE44CECB7C13/jobs/366589"
-    },
-    {
-      "id": "EH-359652",
-      "paycomId": "359652",
-      "reqId": "41609",
-      "title": "Maintenance Technician",
-      "department": "Facilities",
-      "location": "St. Charles, MO",
-      "type": "Full-Time",
-      "schedule": "",
-      "posted": "2026-10-24",
-      "featured": false,
-      "summary": "The Maintenance Technician is responsible for general maintenance services and repairs for a multi-location facility in the areas of plumbing, carpentry, painting, and electrical. A successful maintenance technician will perform duties in a manner th",
-      "description": "",
-      "salary": "$28.00 - $29.00",
-      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/94B3CAF17B7DBAF1453DBE44CECB7C13/jobs/359652"
     },
     {
       "id": "EH-362109",
